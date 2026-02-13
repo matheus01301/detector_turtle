@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['tatu']
+
+roboflow:
+  workspace: matheus-marinho-pw9ib
+  project: tatuuu
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/matheus-marinho-pw9ib/tatuuu/dataset/2

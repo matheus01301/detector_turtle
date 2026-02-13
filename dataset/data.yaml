@@ -1,0 +1,5 @@
+path: C:/Users/Matheus Marinho/python/dataset
+train: images/train
+val: images/val
+names:
+  0: tatu
